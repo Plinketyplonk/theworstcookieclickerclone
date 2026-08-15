@@ -4,7 +4,7 @@ p.init()
 
 screen = p.display.set_mode((1000, 1000))
 
-p.display.set_caption("Reptillion Slave Simulator")
+p.display.set_caption("Reptillion Simulator")
 
 clock = p.time.Clock()
 
